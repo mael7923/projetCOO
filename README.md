@@ -22,3 +22,12 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 
 
+## TP2
+
+* modelisation velo et accesoire 
+* 
+
+## a faire
+
+* faire station et centre de controle 
+
