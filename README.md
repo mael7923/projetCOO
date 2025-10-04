@@ -31,3 +31,23 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 * faire station et centre de controle 
 
+
+
+
+## modelisation
+
+*
+
+* décorateur pour accessoires 
+
+* state état vélo -> disponible loué vol
+
+* state etat des station -> vide plein ????
+
+* Strategie pour la redistribution 
+
+* visitor pour reparateur et autre metier 
+
+
+* Singleton pour le centre de controle un seul centre pas besoin de 2 ???
+
