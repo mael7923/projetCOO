@@ -29,27 +29,23 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 ## a faire
 
-* faire station et centre de controle 
-
-
-
 
 ## modelisation
 
+- fait 
 
+* Singleton pour le centre de controle 
+* Factory methode pour les sations
 * décorateur pour accessoires 
+* state état vélo -> deposé retiré volé
 
-* state état vélo -> disponible loué vol
-
-* state etat des station -> vide plein ????
+- a faire 
 
 * Strategie pour la redistribution 
-
 * visitor pour reparateur et autre metier 
 
 
-* Singleton pour le centre de controle 
-* Factory methode pour les sations 
+ 
 
 
 

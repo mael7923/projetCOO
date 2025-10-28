@@ -10,7 +10,6 @@ public class ClassicBike implements Velo{
 
     private void ClassiqueBike(){
         this.price=PRICECLASSIQUEBIKE;
-        this.etat=etat;
     }
 
     @Override

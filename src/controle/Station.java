@@ -43,4 +43,12 @@ public class Station {
     public ArrayList<Velo> getVelos(){
         return this.velos;
     }
+
+    public int getNbVelos(){
+        return this.velos.size();
+    }
+
+    public int getCapacite(){
+        return this.capacite;
+    }
 }

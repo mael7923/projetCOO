@@ -1,8 +1,10 @@
 package controle;
 
 import java.util.*;
+import strategie.*;
 
 public class CentreDeControle {
+    
 
     //singleton
     private static CentreDeControle instance = null;
@@ -10,7 +12,11 @@ public class CentreDeControle {
     private HashMap<Integer, Station> stations = new HashMap<>();
     private int compteurId = 0;
 
-    private CentreDeControle() {}
+    private Redistribution strategy;
+
+    private CentreDeControle(){
+        this.strategy = strategy;
+    }
 
     public static CentreDeControle getInstance() {
         if (instance == null) {
@@ -38,5 +44,16 @@ public class CentreDeControle {
 
     public Station getStationById(int id) {
         return stations.get(id);
+    }
+
+    public void setStrategy(Redistribution strategy) {
+        this.strategy = strategy;
+    }
+
+    public void redistribuer() {
+        if (this.strategy != null) {
+            ArrayList<Station> stationList = new ArrayList<>(stations.values());
+            this.strategy.redistribuer(stationList, this);
+        }
     }
 }
