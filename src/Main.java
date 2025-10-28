@@ -1,4 +1,6 @@
 import velo.*;
+import velo.veloDecorateur.Basket;
+import velo.veloDecorateur.LuggageRack;
 
 public class Main {
     public static void main(String[] args) {
@@ -8,6 +10,7 @@ public class Main {
         InterfaceVelo velosimpleBL = new LuggageRack(velosimpleB);
 
         velosimpleBL.operation();
+        velosimpleBL.showPrice();
     }
 }
 

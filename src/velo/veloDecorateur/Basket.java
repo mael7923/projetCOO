@@ -1,5 +1,10 @@
-package velo;
+package velo.veloDecorateur;
+
+import velo.InterfaceVelo;
+
 public class Basket extends DecorateurVelo{
+
+    
 
     public Basket(InterfaceVelo velo){
         super(velo);
@@ -8,6 +13,8 @@ public class Basket extends DecorateurVelo{
     @Override   
     public void operation() {
         super.operation();
+        velo.setPrice(velo.getPrice() + PRICEBASKET);
         System.out.println(" + Basket");
     }
+    
 }
