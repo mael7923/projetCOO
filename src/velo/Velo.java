@@ -1,6 +1,7 @@
 package velo;
 
 import velo.etat.Etat;
+import visiteur.Visiteur;
 
 public interface Velo {
 
@@ -30,6 +31,8 @@ public interface Velo {
 
     public String getEtat();
 
+    //visiteur
+    public void accept(Visiteur visiteur);
     
 
 

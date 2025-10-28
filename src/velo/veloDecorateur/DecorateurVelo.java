@@ -2,6 +2,7 @@ package velo.veloDecorateur;
 
 import velo.Velo;
 import velo.etat.Etat;
+import visiteur.Visiteur;
 
 public abstract class DecorateurVelo implements Velo {
 
@@ -46,5 +47,9 @@ public abstract class DecorateurVelo implements Velo {
 
     public void vole(){
         velo.vole();
+    }
+
+    public void accept(Visiteur visiteur) {
+        velo.accept(visiteur);
     }
 }

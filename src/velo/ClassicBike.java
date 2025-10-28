@@ -2,6 +2,7 @@ package velo;
 
 import velo.etat.DeposeEtat;
 import velo.etat.Etat;
+import visiteur.Visiteur;
 
 public class ClassicBike implements Velo{
 
@@ -49,6 +50,11 @@ public class ClassicBike implements Velo{
 
     public String getEtat(){
         return this.etat.toString(); 
+    }
+
+    @Override
+    public void accept(Visiteur visiteur) {
+        visiteur.visiter(this);
     }
     
 
