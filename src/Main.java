@@ -1,5 +1,9 @@
 import velo.*;
 import velo.veloDecorateur.*;
+import visiteur.*;
+
+import java.nio.ReadOnlyBufferException;
+
 import controle.*;
 
 public class Main {
@@ -55,9 +59,36 @@ public class Main {
 
 
 
+        //cree une station vide 
+        centre.creerStation(15);
+        Station station2 = centre.getStationById(2);
 
-
+        //utilisation un velo 31 fois pour le mettre hors service
+        Velo veloTest = new ClassicBike();
+        for(int i=0; i<34; i++){
+            try{
+                System.out.println("utilisation numero :"+(i+1));
+                station2.deposerVelo(veloTest);
+                Velo v = station2.retirerVelo();
+            }catch(Exception e){
+                System.out.println(e.getMessage());
+            }
         
+        }
+        System.out.println("etat velo :"+veloTest.getEtat());
+
+        // test visiteur
+        Visiteur reparateur = new Reparateur();
+        veloTest.accept(reparateur);
+        System.out.println("etat velo :"+veloTest.getEtat());
+
+
+
+
+
+
+
+
 
         
     }

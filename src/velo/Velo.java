@@ -11,6 +11,7 @@ public interface Velo {
     static final int PRICEELECTRICBIKE=50;
     static final int PRICELUGGAGERACK = 10;
     static final int PRICEBASKET = 10;
+    static final int NB_UTILISATIONS_MAX = 30;
 
 
     // decorateur
@@ -33,6 +34,10 @@ public interface Velo {
 
     //visiteur
     public void accept(Visiteur visiteur);
+
+    public int getNbUtilisations();
+    public int add1NbUtilisations();
+    public void resetNbUtilisations(); 
     
 
 

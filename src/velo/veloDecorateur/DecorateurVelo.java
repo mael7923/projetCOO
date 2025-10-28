@@ -52,4 +52,16 @@ public abstract class DecorateurVelo implements Velo {
     public void accept(Visiteur visiteur) {
         velo.accept(visiteur);
     }
+
+    public int getNbUtilisations() {
+        return velo.getNbUtilisations();
+    }
+
+    public int add1NbUtilisations() {
+        return velo.add1NbUtilisations();
+    }
+
+    public void resetNbUtilisations(){
+        velo.resetNbUtilisations();
+    }
 }

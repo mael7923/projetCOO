@@ -2,9 +2,9 @@ package velo.etat;
 import velo.Velo;
 
 
-public class Vole extends Etat {
+public class VoleEtat extends Etat {
 
-    public Vole(Velo velo){
+    public VoleEtat(Velo velo){
         super(velo);
     }
 
@@ -23,8 +23,15 @@ public class Vole extends Etat {
         //on peut pas retirer un velo vole
     }
 
+    @Override
+    public void horsService() {
+        //on peut pas mettre hors service un velo vole
+    }
+
     public String toString(){
         return "Vole";
     }
+
+
     
 }

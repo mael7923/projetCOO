@@ -18,8 +18,13 @@ public class DeposeEtat extends Etat {
     }
 
     public void vole() {
-        this.velo.setEtat(new Vole(this.velo));
+        this.velo.setEtat(new VoleEtat(this.velo));
         System.out.println("Le vélo a été volé.");
+    }
+
+    @Override
+    public void horsService() {
+        //
     }
 
     public String toString(){

@@ -12,6 +12,7 @@ public abstract class Etat {
     public abstract void vole();
     public abstract void depose();
     public abstract void retire();
+    public abstract void horsService();
 
         
 
