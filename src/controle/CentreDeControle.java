@@ -20,7 +20,7 @@ public class CentreDeControle {
         return instance;
     }
 
-    // 💡 Factory Method
+    //factory method
     public void creerStation(int capacite) throws Exception {
         if (capacite < 10 || capacite > 20) {
             throw new Exception("Capacité invalide");

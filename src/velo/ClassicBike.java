@@ -2,10 +2,10 @@ package velo;
 import java.util.ArrayList;
 
 
-public class ClassicBike implements InterfaceVelo{
+public class ClassicBike implements Velo{
 
     protected int price;
-         
+
     private void ClassiqueBike(){
         this.price=PRICECLASSIQUEBIKE;
     }

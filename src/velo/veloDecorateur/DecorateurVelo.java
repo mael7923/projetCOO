@@ -1,12 +1,12 @@
 package velo.veloDecorateur;
 
-import velo.InterfaceVelo;
+import velo.Velo;
 
-public abstract class DecorateurVelo implements InterfaceVelo {
+public abstract class DecorateurVelo implements Velo {
 
-    protected InterfaceVelo velo;
+    protected Velo velo;
 
-    public DecorateurVelo(InterfaceVelo velo){
+    public DecorateurVelo(Velo velo){
         this.velo=velo;
     }
 

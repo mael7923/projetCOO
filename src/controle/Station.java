@@ -6,14 +6,14 @@ import java.util.ArrayList;
 public class Station {
     private int id;
     private int capacite;
-    private ArrayList<InterfaceVelo> velos = new ArrayList<>();
+    private ArrayList<Velo> velos = new ArrayList<>();
 
     public Station(int id, int capacite) {
         this.id = id;
         this.capacite = capacite;
     }
 
-    public boolean deposerVelo(InterfaceVelo velo) {
+    public boolean deposerVelo(Velo velo) {
         if (velos.size() < capacite) {
             velos.add(velo);
             CentreDeControle.getInstance();
@@ -22,9 +22,9 @@ public class Station {
         return false;
     }
 
-    public InterfaceVelo retirerVelo() throws Exception {
+    public Velo retirerVelo() throws Exception {
         if (!velos.isEmpty()) {
-            InterfaceVelo velo = velos.remove(velos.size() - 1);
+            Velo velo = velos.remove(velos.size() - 1);
             CentreDeControle.getInstance();
             return velo; 
         }else{
@@ -38,7 +38,7 @@ public class Station {
         return this.id;
     }
 
-    public ArrayList<InterfaceVelo> getVelos(){
+    public ArrayList<Velo> getVelos(){
         return this.velos;
     }
 }

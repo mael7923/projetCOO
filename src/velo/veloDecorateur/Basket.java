@@ -1,12 +1,12 @@
 package velo.veloDecorateur;
 
-import velo.InterfaceVelo;
+import velo.Velo;
 
 public class Basket extends DecorateurVelo{
 
     
 
-    public Basket(InterfaceVelo velo){
+    public Basket(Velo velo){
         super(velo);
     }
 

@@ -13,15 +13,15 @@ public class Main {
       
         
         
-        InterfaceVelo velosimple = new ClassicBike();
-        InterfaceVelo velosimpleB = new Basket(velosimple);
-        InterfaceVelo velosimpleBL = new LuggageRack(velosimpleB);
+        Velo velosimple = new ClassicBike();
+        Velo velosimpleB = new Basket(velosimple);
+        Velo velosimpleBL = new LuggageRack(velosimpleB);
 
         velosimpleBL.operation();
         velosimpleBL.showPrice();
 
-        InterfaceVelo veloElec = new ElectricBike();
-        InterfaceVelo velosElecB = new Basket(veloElec);
+        Velo veloElec = new ElectricBike();
+        Velo velosElecB = new Basket(veloElec);
 
         velosElecB.operation();
         velosElecB.showPrice();
@@ -31,7 +31,7 @@ public class Main {
         station0.deposerVelo(velosimpleBL);
         station0.deposerVelo(velosElecB);
 
-        System.out.println(station0.getVelos());
+        System.out.println("station : "+station0.getId()+" "+station0.getVelos());
 
 
 

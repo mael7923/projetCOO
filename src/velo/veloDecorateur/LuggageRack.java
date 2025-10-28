@@ -1,12 +1,12 @@
 package velo.veloDecorateur;
 
-import velo.InterfaceVelo;
+import velo.Velo;
 
 public class LuggageRack extends DecorateurVelo {
 
     
 
-    public LuggageRack(InterfaceVelo velo){
+    public LuggageRack(Velo velo){
         super(velo);
     }
 

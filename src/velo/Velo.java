@@ -2,7 +2,7 @@ package velo;
 
 
 
-public interface InterfaceVelo {
+public interface Velo {
 
     //
     static final int PRICECLASSIQUEBIKE=20;
