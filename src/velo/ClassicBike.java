@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class ClassicBike implements InterfaceVelo{
 
     protected int price;
-     
+         
     private void ClassiqueBike(){
         this.price=PRICECLASSIQUEBIKE;
     }

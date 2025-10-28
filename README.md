@@ -36,7 +36,6 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 ## modelisation
 
-*
 
 * décorateur pour accessoires 
 
@@ -49,5 +48,8 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 * visitor pour reparateur et autre metier 
 
 
-* Singleton pour le centre de controle un seul centre pas besoin de 2 ???
+* Singleton pour le centre de controle 
+* Factory methode pour les sations 
+
+
 

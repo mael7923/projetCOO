@@ -2,7 +2,7 @@ package velo;
 public class ElectricBike extends ClassicBike{
 
 
-    private ElectricBike(){
+    public ElectricBike(){
         super();
         this.price = PRICEELECTRICBIKE;
     }

@@ -4,7 +4,7 @@ import velo.InterfaceVelo;
 
 public class LuggageRack extends DecorateurVelo {
 
-    static final int PRICELUGGAGERACK = 20;
+    
 
     public LuggageRack(InterfaceVelo velo){
         super(velo);
