@@ -14,6 +14,7 @@ public class Main {
         
         
         Velo velosimple = new ClassicBike();
+        System.out.println(velosimple.getEtat());
         Velo velosimpleB = new Basket(velosimple);
         Velo velosimpleBL = new LuggageRack(velosimpleB);
 

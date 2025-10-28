@@ -1,13 +1,16 @@
 package velo;
-import java.util.ArrayList;
 
+import velo.etat.DeposeEtat;
+import velo.etat.Etat;
 
 public class ClassicBike implements Velo{
 
     protected int price;
+    protected Etat etat = new DeposeEtat(this);
 
     private void ClassiqueBike(){
         this.price=PRICECLASSIQUEBIKE;
+        this.etat=etat;
     }
 
     @Override
@@ -29,6 +32,25 @@ public class ClassicBike implements Velo{
         System.out.println("Total Price: " + this.price);
     }
 
+    public void depose(){
+        this.etat.depose();
+    }
+
+    public void retire(){
+        this.etat.retire();
+    }
+
+    public void vole(){
+        this.etat.vole();
+    }
+
+    public void setEtat(Etat etat){
+        this.etat=etat;
+    }
+
+    public String getEtat(){
+        return this.etat.toString(); 
+    }
     
 
     

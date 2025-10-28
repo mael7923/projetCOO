@@ -1,6 +1,7 @@
 package velo.etat;
 import velo.Velo;
 
+
 public class Vole extends Etat {
 
     public Vole(Velo velo){
@@ -8,8 +9,22 @@ public class Vole extends Etat {
     }
 
     @Override
-    public void getEtat() {
-        System.out.println("Le vélo a été volé.");
+    public void vole() {
+        //on peut pas voler un velo deja vole
+    }
+
+    @Override
+    public void depose() {
+        System.out.println("vous avez depose un velo volé merci :).");
+    }
+
+    @Override
+    public void retire() {
+        //on peut pas retirer un velo vole
+    }
+
+    public String toString(){
+        return "Vole";
     }
     
 }

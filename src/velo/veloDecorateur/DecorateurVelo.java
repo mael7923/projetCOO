@@ -1,6 +1,7 @@
 package velo.veloDecorateur;
 
 import velo.Velo;
+import velo.etat.Etat;
 
 public abstract class DecorateurVelo implements Velo {
 
@@ -25,5 +26,25 @@ public abstract class DecorateurVelo implements Velo {
 
     public void showPrice(){
         velo.showPrice();
+    }
+
+    public void setEtat(Etat etat){
+        velo.setEtat(etat);
+    }
+
+    public String getEtat(){
+        return velo.getEtat();
+    }
+
+    public void depose(){
+        velo.depose();
+    }
+
+    public void retire(){
+        velo.retire();
+    }
+
+    public void vole(){
+        velo.vole();
     }
 }

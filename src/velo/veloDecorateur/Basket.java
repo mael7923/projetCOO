@@ -16,5 +16,7 @@ public class Basket extends DecorateurVelo{
         velo.setPrice(velo.getPrice() + PRICEBASKET);
         System.out.println(" + Basket");
     }
+
+    
     
 }

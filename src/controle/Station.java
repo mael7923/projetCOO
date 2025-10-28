@@ -15,6 +15,7 @@ public class Station {
 
     public boolean deposerVelo(Velo velo) {
         if (velos.size() < capacite) {
+            velo.depose();
             velos.add(velo);
             CentreDeControle.getInstance();
             return true;
@@ -25,6 +26,7 @@ public class Station {
     public Velo retirerVelo() throws Exception {
         if (!velos.isEmpty()) {
             Velo velo = velos.remove(velos.size() - 1);
+            velo.retire();
             CentreDeControle.getInstance();
             return velo; 
         }else{

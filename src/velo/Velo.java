@@ -1,15 +1,18 @@
 package velo;
 
-
+import velo.etat.Etat;
 
 public interface Velo {
 
-    //
+    
+    //variables 
     static final int PRICECLASSIQUEBIKE=20;
     static final int PRICEELECTRICBIKE=50;
     static final int PRICELUGGAGERACK = 10;
     static final int PRICEBASKET = 10;
 
+
+    // decorateur
     public int getPrice();
 
     public void setPrice(int price);
@@ -17,6 +20,19 @@ public interface Velo {
     public void showPrice();
 
     public void operation();
+
+    // etat
+    public void depose();
+    public void retire();
+    public void vole();
+    
+    public void setEtat(Etat etat);
+
+    public String getEtat();
+
+    
+
+
 
 
 

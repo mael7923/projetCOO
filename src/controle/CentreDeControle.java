@@ -1,7 +1,6 @@
 package controle;
 
 import java.util.*;
-import velo.*;
 
 public class CentreDeControle {
 

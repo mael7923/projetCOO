@@ -9,7 +9,11 @@ public abstract class Etat {
         this.velo=velo;
     }
 
-    public abstract void getEtat();
+    public abstract void vole();
+    public abstract void depose();
+    public abstract void retire();
+
+        
 
 
     
