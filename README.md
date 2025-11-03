@@ -29,23 +29,23 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 ## a faire
 
+* implementer intervalle de temps
+* faire les tests 
 
 ## modelisation
 
-- fait 
-
+ 
 * Singleton pour le centre de controle 
 * Factory methode pour les sations
 * décorateur pour accessoires 
 * state état vélo -> deposé retiré volé
-
-- a faire 
-
 * Strategie pour la redistribution 
 * visitor pour reparateur et autre metier 
 
 
- 
+- test 
+
+* Factory methode pour tester les velo
 
 
 

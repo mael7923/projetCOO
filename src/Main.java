@@ -11,6 +11,10 @@ public class Main {
 
 
         CentreDeControle centre = CentreDeControle.getInstance();
+        // création stations
+
+       
+
 
         // 10 < 15 < 20 pas d'exception
         centre.creerStation(15);
@@ -84,7 +88,23 @@ public class Main {
 
 
 
+        // cree un station et des users pour tester la location de velo
+         centre.creerStation(10);
+        Station station3 = centre.getStationById(3);
+        station3.deposerVelo(new ClassicBike());
+        station3.deposerVelo(new ElectricBike());
 
+
+        User user1 = new User("1", 50);
+        User user2 = new User("2", 0);
+
+        // user1 loue un velo
+    
+        user1.louerVelo(station3);
+
+        // user2 essaye de louer un velo mais n'a pas assez d'argent
+        user2.louerVelo(station3);
+        
 
 
 
