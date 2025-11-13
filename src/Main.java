@@ -5,6 +5,7 @@ import visiteur.*;
 import java.nio.ReadOnlyBufferException;
 
 import controle.*;
+import user.User;
 
 public class Main {
     public static void main(String[] args) throws Exception {

@@ -2,6 +2,9 @@
 
 Vanderhaegen Mael
 
+
+java -jar junit-console.jar --class-path bin --scan-class-path
+
 intro:
 
 ## HowTo
