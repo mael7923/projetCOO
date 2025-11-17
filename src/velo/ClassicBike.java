@@ -11,7 +11,7 @@ public class ClassicBike implements Velo{
     // nombre d'utilisation plus de 30 fois, le velo doit etre mis en hors service
     protected int nbUtilisations = 0;
 
-    private void ClassiqueBike(){
+    public ClassicBike(){
         this.price=PRICECLASSIQUEBIKE;
     }
 
@@ -27,7 +27,7 @@ public class ClassicBike implements Velo{
 
   
     public void setPrice(int price) {
-        this.price += price;
+        this.price = price;
     }
 
     public void showPrice(){

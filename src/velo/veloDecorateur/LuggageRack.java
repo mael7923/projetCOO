@@ -16,4 +16,8 @@ public class LuggageRack extends DecorateurVelo {
         velo.setPrice(velo.getPrice() + PRICELUGGAGERACK);
         System.out.println(" + Luggage Rack");
     }
+
+    public int getPrice() {
+        return super.getPrice() + PRICELUGGAGERACK;
+    }
 }

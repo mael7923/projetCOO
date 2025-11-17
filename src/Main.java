@@ -105,6 +105,19 @@ public class Main {
 
         // user2 essaye de louer un velo mais n'a pas assez d'argent
         user2.louerVelo(station3);
+
+
+
+        // affichage de price velo 
+        Velo v1 = new ClassicBike();
+        Velo v2 = new ElectricBike();
+        v1.showPrice();
+        v2.showPrice();
+
+        // ajout accessoires
+        Velo v3 = new Basket(v1);
+        Velo v4 = new LuggageRack(v3);
+        v4.showPrice();
         
 
 
