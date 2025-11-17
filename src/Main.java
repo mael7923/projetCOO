@@ -35,6 +35,8 @@ public class Main {
         velosElecB.operation();
         velosElecB.showPrice();
 
+        
+
         // dépôt des vélos dans la station 0
         Station station0 = centre.getStationById(0);
 
