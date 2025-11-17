@@ -17,7 +17,10 @@ public class TestDecorateur {
         Velo velosimple = new ClassicBike();
         Velo velosimpleB = new Basket(velosimple);
         Velo velosimpleBL = new LuggageRack(velosimpleB);
+        velosimpleBL.operation();
         assertEquals(Velo.PRICECLASSIQUEBIKE + Velo.PRICEBASKET + Velo.PRICELUGGAGERACK, velosimpleBL.getPrice());
     }
+
+
     
 }

@@ -14,9 +14,6 @@ public class Main {
         CentreDeControle centre = CentreDeControle.getInstance();
         // création stations
 
-       
-
-
         // 10 < 15 < 20 pas d'exception
         centre.creerStation(15);
       
