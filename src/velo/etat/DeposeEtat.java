@@ -24,7 +24,7 @@ public class DeposeEtat extends Etat {
 
     @Override
     public void horsService() {
-        //
+        // un velo depose ne peut pas etre mis hors service directement
     }
 
     public String toString(){

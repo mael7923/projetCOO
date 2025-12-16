@@ -9,12 +9,35 @@ intro:
 
 ## HowTo
 
-avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
-* R´ecup´erer les sources du projet depuis votre d´epˆot;
-* G´en´erer la documentation (pr´ecisez la localisation de cette documentation);
-* Compiler et ex´ecuter les sources. N’oubliez pas de pr´eciser o`u se placer pour ex´ecuter ces commandes;
-* Compiler et ex´ecuter les tests (voir plus bas);
-* G´en´erer et ex´ecuter l’archive (.jar) du projet;
+
+# 1. Récupérer les sources
+git clone https://gitlab-etu.fil.univ-lille.fr/mael.vanderhaegen.etu/vanderhaegen_coo
+cd vanderhaegen_coo
+
+mkdir -p doc
+javadoc -d doc -sourcepath src -subpackages controle:simulation:strategie:user:velo:visiteur -encoding UTF-8 -charset UTF-8
+
+
+mkdir -p classes
+javac -sourcepath src src/Main.java -d classes
+
+# 4. Exécuter les sources
+java -classpath classes Main
+
+# 5. Compiler les tests
+find test -name "*Test*.java" | xargs javac -cp "classes:junit-console.jar" -sourcepath test -d classes
+
+# 6. Exécuter les tests (exemples)
+java -jar junit-console.jar --class-path classes --scan-classpath
+
+# 7. Générer le JAR
+echo "Main-Class: Main" > manifest.txt
+echo "" >> manifest.txt
+jar cvfm vanderhaegen_coo.jar manifest.txt -C classes .
+rm manifest.txt
+
+# 8. Exécuter le JAR
+java -jar vanderhaegen_coo.jar
 
 
 ## Pr´esentation d’´el´ements de code saillants

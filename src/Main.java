@@ -66,8 +66,9 @@ public class Main {
         System.out.println("nb velos station 0  : "+station0.getNbVelos());
 
 
-
+*/
         //cree une station vide 
+        CentreDeControle centre = CentreDeControle.getInstance();
         centre.creerStation(15);
         Station station2 = centre.getStationById(2);
 
@@ -81,8 +82,8 @@ public class Main {
             }catch(Exception e){
                 System.out.println(e.getMessage());
             }
-        
         }
+            /* 
         System.out.println("etat velo :"+veloTest.getEtat());
 
         // test visiteur

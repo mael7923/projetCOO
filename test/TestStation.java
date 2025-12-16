@@ -1,6 +1,7 @@
 package test;
 
-import static org.junit.Assert.assertThrows;
+import static org.junit.Assert.*;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertAll;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
@@ -54,7 +55,7 @@ public class TestStation {
     @Test
     public void testRetirerVeloAvecException(){
         Station station = new Station(1, 10);
-        assertThrows(station.retirerVelo());
+        assertThrows(Exception.class, () -> station.retirerVelo());
     }
 
 
