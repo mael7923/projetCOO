@@ -50,5 +50,7 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 * Factory methode pour tester les velo
 
+- observeur
+
 
 

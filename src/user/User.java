@@ -50,4 +50,8 @@ public class User {
         return this.argent;
     }
 
+    public Boolean hasVelo(){
+        return this.velo != null;
+    }
+
 }

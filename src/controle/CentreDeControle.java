@@ -1,7 +1,11 @@
 package controle;
 
 import java.util.*;
+
+import visiteur.Reparateur;
+import visiteur.Visiteur;
 import strategie.*;
+import velo.Velo;
 
 public class CentreDeControle {
     
@@ -15,7 +19,7 @@ public class CentreDeControle {
     private Redistribution strategy;
 
     private CentreDeControle(){
-        this.strategy = strategy;
+        this.strategy = new Classique();
     }
 
     public static CentreDeControle getInstance() {
@@ -54,6 +58,28 @@ public class CentreDeControle {
         if (this.strategy != null) {
             ArrayList<Station> stationList = new ArrayList<>(stations.values());
             this.strategy.redistribuer(stationList, this);
+        }
+    }
+    public int getNbStations(){
+        return this.stations.size();
+    }
+
+    public void verifierRedistribution(){
+        redistribuer();
+    }
+
+    public void gererVelosHorsService(){
+        ArrayList<Station> stationList = new ArrayList<>(stations.values());
+        for(Station station : stationList){
+            ArrayList<Velo> velos = station.getVelos();
+            Iterator<Velo> iterator = velos.iterator();
+            while(iterator.hasNext()){
+                Velo velo = iterator.next();
+                if(velo.getEtat().equals("Hors service")){
+                    Visiteur reparateur = new Reparateur();
+                    velo.accept(reparateur);
+                }
+            }
         }
     }
 }

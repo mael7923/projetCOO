@@ -5,12 +5,16 @@ import visiteur.*;
 import java.nio.ReadOnlyBufferException;
 
 import controle.*;
+import simulation.Simulation;
 import user.User;
 
 public class Main {
     public static void main(String[] args) throws Exception {
 
 
+        Simulation simulation = new Simulation(20); // 20 intervalles
+        simulation.lancer();
+/** 
         CentreDeControle centre = CentreDeControle.getInstance();
         // création stations
 
@@ -119,7 +123,7 @@ public class Main {
         v4.showPrice();
         
 
-
+*/
 
 
 
