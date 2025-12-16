@@ -21,7 +21,7 @@ public class TestUser {
         station.deposerVelo(velo);
         User user = new User("A", 50);
         user.louerVelo(station);
-        assertEquals(user.getArgent(), 50- velo.getPrice());
+        assertEquals(user.getArgent(), 50 - velo.getPrice());
     }
 
     @Test

@@ -32,17 +32,21 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 ## a faire
 
-* implementer intervalle de temps
 * faire les tests 
 
 ## modelisation
 
  
 * Singleton pour le centre de controle 
-* Factory methode pour les sations
+
+* Factory methode pour les sations -> pas correcte parce que les station sont toujours les meme
+
 * décorateur pour accessoires 
+
 * state état vélo -> deposé retiré volé
+
 * Strategie pour la redistribution 
+
 * visitor pour reparateur et autre metier 
 
 
@@ -50,7 +54,9 @@ avec une liste de commandes pr´ecises (makefile autoris´e) permettant de :
 
 * Factory methode pour tester les velo
 
-- observeur
+- observeur -> normalement pour le centre de controle mais je n'avais pas vue le prinpe est que le centre de controle doit etre notifier a chaque modification l'implementation d'un observeur aurai etais logique 
+
+- interface velo en interface vehicule pour pouvoir ajouter des trotinette 
 
 
 
